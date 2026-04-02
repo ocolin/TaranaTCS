@@ -1,0 +1,37 @@
+{
+    "name": "ocolin/tarana-tcs",
+    "description": "PHP Rest client for Tarana TSC API",
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "require": {
+        "php": "^8.3",
+        "guzzlehttp/guzzle": "^7.10",
+        "ocolin/global-type": "^2.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^13.0",
+        "phpstan/phpstan": "^2.1",
+        "ocolin/easyenv": "^3.0"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Ocolin\\TaranaTCS\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Ocolin\\TaranaTCS\\Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Colin Miller",
+            "email": "ocolin@cruzio.com"
+        }
+    ],
+    "scripts": {
+        "test": "vendor/bin/phpunit --no-coverage --display-deprecations --display-notices",
+        "test-coverage": "XDEBUG_MODE=coverage vendor/bin/phpunit --coverage-html coverage"
+    }
+}
